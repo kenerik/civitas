@@ -1,0 +1,19 @@
+[Unit]
+Description=Civitas Local Mainnet Analytics
+After=network.target postgresql.service
+[Service]
+User=kenerik
+WorkingDirectory=/home/kenerik/civitas
+ExecStart=/home/kenerik/.local/civitas-node/bin/node local.cjs
+Environment=PGPASSFILE=/home/kenerik/civitas-private/pgpass
+Restart=on-failure
+RestartSec=30
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+RestrictAddressFamilies=AF_INET AF_UNIX
+IPAddressDeny=any
+IPAddressAllow=localhost
+[Install]
+WantedBy=multi-user.target

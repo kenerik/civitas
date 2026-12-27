@@ -1,0 +1,23 @@
+.cvproposal{border:1px solid #2a504a;border-radius:16px;padding:20px;background:linear-gradient(120deg,#102b29,#0c1b20);margin:14px 0}
+.cvfacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:16px;color:#a6c8c3;font-size:13px}
+.cvfacts b,.cvdoc small,.cvproposal small{display:block;color:#fafefe;margin-top:6px;overflow-wrap:anywhere}
+.cvfacts b{font-size:18px;font-variant-numeric:tabular-nums}
+.cvfacts div:first-child b,.cvdoc a,.cvtip strong{color:#63e4c2}
+.cvproposal pre,.cvdoc pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.cvabstract{max-width:90ch;line-height:1.55;color:#cee2df;overflow-wrap:anywhere}
+.cvproposal details{margin:14px 0;font-size:13px}
+.cvstrip{display:flex;height:6px;border-radius:8px;overflow:hidden;background:#28423e}
+.kl button.cvread,.cvdoc button{border:1px solid #39645e;color:#79ebce;background:#163b35;padding:7px 12px;border-radius:9px;white-space:nowrap;cursor:pointer;font:inherit;font-size:14px}
+.kl button.cvread:hover,.cvdoc button:hover{background:#20524b}
+.cvtip,.cvdoc{color:#e6f4f4;background:#102426;border:1px solid #397068;border-radius:16px;box-shadow:0 16px 55px #0008;overflow-wrap:anywhere}
+.cvtip{position:fixed;z-index:500;pointer-events:none;width:min(390px,94vw);max-height:240px;overflow:hidden;font-size:14px;line-height:1.5;padding:16px;box-sizing:border-box}
+.cvtip strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:6px}
+.cvdoc{width:min(760px,94vw);max-height:86dvh;padding:0;margin:auto;overscroll-behavior:contain}
+.cvdoc::backdrop{background:#010a0bc9;backdrop-filter:blur(4px)}
+.cvdoc header{position:sticky;top:0;background:#163433;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;color:#75dec3}
+.cvdoc article{padding:6px clamp(18px,4vw,36px) 28px;line-height:1.7;font-size:16px}
+.cvdoc h2{line-height:1.3;font-size:24px}.cvdoc h3{margin:22px 0 6px;color:#83dfca}
+.cvdoc p{white-space:pre-line;margin:8px 0 16px}.cvdoc small{color:#a7c3c4;font-size:12px}.cvdoc li{margin:9px 0}.cvdoc hr{border:0;border-top:1px solid #31534f}
+body:has(.cvdoc[open]){overflow:hidden}
+@media(prefers-reduced-motion:no-preference){.cvtip,.cvdoc[open]{animation:cvReveal .18s ease-out both}}
+.cvdoc .cvwarning{padding:12px;border-left:3px solid #e8ba6a;background:#342e22;color:#ffe1a6;font-size:14px}.cvdoc article p{unicode-bidi:plaintext}

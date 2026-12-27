@@ -1,3 +1,5 @@
+> KryptoLabs local branch: see [local deployment](local/README.md). The following describes the upstream version.
+
 # Civitas
 
 Governance intelligence for Cardano.

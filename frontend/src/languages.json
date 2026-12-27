@@ -1,0 +1,1430 @@
+{
+  "Stake pools": [
+    "Stakepooler",
+    "Pools de staking",
+    "Stake pools",
+    "ステークプール"
+  ],
+  "CC-medlemmer": [
+    "CC-medlemmer",
+    "Miembros del CC",
+    "CC members",
+    "CCメンバー"
+  ],
+  "Forslag": [
+    "Forslag",
+    "Propuestas",
+    "Proposals",
+    "提案"
+  ],
+  "Alle": [
+    "Alle",
+    "Todos",
+    "All",
+    "すべて"
+  ],
+  "Ingen data ennå. Prøver igjen automatisk.": [
+    "Ingen data ennå. Prøver igjen automatisk.",
+    "Aún no hay datos. Se reintentará automáticamente.",
+    "No data yet. Retrying automatically.",
+    "データがありません。自動的に再試行します。"
+  ],
+  "Henter stemmer fra DB Sync …": [
+    "Henter stemmer fra DB Sync …",
+    "Cargando votos de DB Sync…",
+    "Loading votes from DB Sync…",
+    "DB Syncから投票を読み込んでいます…"
+  ],
+  "Iverksatt": [
+    "Iverksatt",
+    "Ejecutada",
+    "Enacted",
+    "施行済み"
+  ],
+  "Vedtatt": [
+    "Vedtatt",
+    "Ratificada",
+    "Ratified",
+    "批准済み"
+  ],
+  "Utløpt": [
+    "Utløpt",
+    "Caducada",
+    "Expired",
+    "期限切れ"
+  ],
+  "Fjernet": [
+    "Fjernet",
+    "Retirada",
+    "Dropped",
+    "除外済み"
+  ],
+  "Åpent": [
+    "Åpent",
+    "Abierta",
+    "Open",
+    "受付中"
+  ],
+  "Fant ingen match.": [
+    "Fant ingen match.",
+    "No se encontraron resultados.",
+    "No match found.",
+    "該当する項目がありません。"
+  ],
+  "Tilbake til": [
+    "Tilbake til",
+    "Volver a",
+    "Back to",
+    "戻る"
+  ],
+  "Epoke": [
+    "Epoke",
+    "Época",
+    "Epoch",
+    "エポック"
+  ],
+  "Velger": [
+    "Velger",
+    "Votante",
+    "Voter",
+    "投票者"
+  ],
+  "Stemme": [
+    "Stemme",
+    "Voto",
+    "Vote",
+    "投票"
+  ],
+  "Anker": [
+    "Anker",
+    "Ancla",
+    "Anchor",
+    "アンカー"
+  ],
+  "Transaksjon": [
+    "Transaksjon",
+    "Transacción",
+    "Transaction",
+    "トランザクション"
+  ],
+  "Status": [
+    "Status",
+    "Estado",
+    "Status",
+    "状態"
+  ],
+  "Ja": [
+    "Ja",
+    "Sí",
+    "Yes",
+    "賛成"
+  ],
+  "Nei": [
+    "Nei",
+    "No",
+    "No",
+    "反対"
+  ],
+  "Avstår": [
+    "Avstår",
+    "Abstención",
+    "Abstain",
+    "棄権"
+  ],
+  "Stemmehandlinger": [
+    "Stemmehandlinger",
+    "Votos emitidos",
+    "Votes cast",
+    "投票件数"
+  ],
+  "Unike forslag": [
+    "Unike forslag",
+    "Propuestas únicas",
+    "Unique proposals",
+    "提案数（重複なし）"
+  ],
+  "Med anker": [
+    "Med anker",
+    "Con ancla",
+    "With anchor",
+    "アンカー付き"
+  ],
+  "Siste stemme": [
+    "Siste stemme",
+    "Último voto",
+    "Last vote",
+    "最終投票"
+  ],
+  "ADA ved epokestart": [
+    "ADA ved epokestart",
+    "ADA al inicio de la época",
+    "ADA at epoch start",
+    "エポック開始時のADA"
+  ],
+  "MAINNET　/　EPOKE": [
+    "MAINNET　/　EPOKE",
+    "MAINNET / ÉPOCA",
+    "MAINNET / EPOCH",
+    "MAINNET / エポック"
+  ],
+  "· SISTE OPPDATERING FEILET": [
+    "· SISTE OPPDATERING FEILET",
+    "· ERROR EN LA ÚLTIMA ACTUALIZACIÓN",
+    "· LAST UPDATE FAILED",
+    "· 前回の更新に失敗"
+  ],
+  "Vis stemmer fra": [
+    "Vis stemmer fra",
+    "Mostrar votos de",
+    "Show votes from",
+    "投票者グループ"
+  ],
+  "· Tidligere registrert navn": [
+    "· Tidligere registrert navn",
+    "· Nombre registrado anteriormente",
+    "· Previous registered name",
+    "· 以前の登録名"
+  ],
+  "· Innlevert i epoke": [
+    "· Innlevert i epoke",
+    "· Presentada en la época",
+    "· Submitted in epoch",
+    "· 提出エポック"
+  ],
+  "Forslagsdata fra kjeden": [
+    "Forslagsdata fra kjeden",
+    "Datos de la propuesta en la cadena",
+    "On-chain proposal data",
+    "オンチェーン提案データ"
+  ],
+  "· siste stemme": [
+    "· siste stemme",
+    "· último voto",
+    "· latest vote",
+    "· 最新の投票"
+  ],
+  "Stemmehandlinger for valgt gruppe vises nedenfor. Tidligere stemmer på samme forslag er merket.": [
+    "Stemmehandlinger for valgt gruppe vises nedenfor. Tidligere stemmer på samme forslag er merket.",
+    "Se muestran los votos del grupo seleccionado. Se indican los votos anteriores sobre la misma propuesta.",
+    "Votes by the selected group are listed below. Earlier votes on the same proposal are marked.",
+    "選択したグループの投票です。同じ提案への過去の投票には印が付いています。"
+  ],
+  "Siste stemme per velger i valgt gruppe, uten vekting.": [
+    "Siste stemme per velger i valgt gruppe, uten vekting.",
+    "Último voto de cada votante del grupo, sin ponderar.",
+    "Latest vote per voter in this group, unweighted.",
+    "グループ内の各投票者の最新の投票です。重み付けはありません。"
+  ],
+  "Historisk oversikt inkludert tidligere medlemmer. Velg en ID for å se stemmene.": [
+    "Historisk oversikt inkludert tidligere medlemmer. Velg en ID for å se stemmene.",
+    "Incluye antiguos miembros. Selecciona un ID para ver el historial de votos.",
+    "Includes former members. Select an ID to see voting history.",
+    "過去のメンバーを含みます。IDを選ぶと投票履歴を確認できます。"
+  ],
+  "Søk i listen": [
+    "Søk i listen",
+    "Buscar en la lista",
+    "Search this list",
+    "リスト内を検索"
+  ],
+  "Søk på navn, ID eller epoke": [
+    "Søk på navn, ID eller epoke",
+    "Buscar por nombre, ID o época",
+    "Search name, ID or epoch",
+    "名前、ID、エポックで検索"
+  ],
+  "treff": [
+    "treff",
+    "resultados",
+    "results",
+    "件"
+  ],
+  "(tidligere)": [
+    "(tidligere)",
+    "(anterior)",
+    "(previous)",
+    "（以前）"
+  ],
+  "URL og hash": [
+    "URL og hash",
+    "URL y hash",
+    "URL and hash",
+    "URLとハッシュ"
+  ],
+  "Avregistrert": [
+    "Avregistrert",
+    "Dado de baja",
+    "Retired",
+    "登録解除済み"
+  ],
+  "Registrert": [
+    "Registrert",
+    "Registrado",
+    "Registered",
+    "登録済み"
+  ],
+  "Ukjent": [
+    "Ukjent",
+    "Desconocido",
+    "Unknown",
+    "不明"
+  ],
+  "· Script": [
+    "· Script",
+    "· Script",
+    "· Script",
+    "· スクリプト"
+  ],
+  "Vis flere": [
+    "Vis flere",
+    "Mostrar más",
+    "Show more",
+    "さらに表示"
+  ],
+  "Oversikt": [
+    "Oversikt",
+    "Resumen",
+    "Overview",
+    "概要"
+  ],
+  "Nodestatus": [
+    "Nodestatus",
+    "Estado del nodo",
+    "Node status",
+    "ノード状況"
+  ],
+  "Ingen kontakt med": [
+    "Ingen kontakt med",
+    "No se puede conectar con",
+    "Cannot reach",
+    "接続できません"
+  ],
+  ". Nytt forsøk om 30 sekunder.": [
+    ". Nytt forsøk om 30 sekunder.",
+    ". Nuevo intento en 30 segundos.",
+    ". Retrying in 30 seconds.",
+    "。30秒後に再試行します。"
+  ],
+  "Leser noden …": [
+    "Leser noden …",
+    "Leyendo datos del nodo…",
+    "Reading node data…",
+    "ノードから読み込んでいます…"
+  ],
+  "PREVIEW　/　TESTNET · MAGIC 2": [
+    "PREVIEW　/　TESTNET · MAGIC 2",
+    "PREVIEW / RED DE PRUEBAS · MAGIC 2",
+    "PREVIEW / TESTNET · MAGIC 2",
+    "PREVIEW / テストネット · MAGIC 2"
+  ],
+  "MAINNET　/　LEDGER": [
+    "MAINNET　/　LEDGER",
+    "MAINNET / LIBRO MAYOR",
+    "MAINNET / LEDGER",
+    "MAINNET / 台帳"
+  ],
+  "Testnett fra lokal Cardano-node. Historikk, metadata og Beyond MVG krever egne datakilder og vises bare på Mainnet.": [
+    "Testnett fra lokal Cardano-node. Historikk, metadata og Beyond MVG krever egne datakilder og vises bare på Mainnet.",
+    "Datos de la red de pruebas del nodo Cardano local. El historial, los metadatos y Beyond MVG solo están disponibles en Mainnet.",
+    "Testnet data from the local Cardano node. History, metadata and Beyond MVG are available only on Mainnet.",
+    "ローカルのCardanoノードから取得したテストネットのデータです。履歴、メタデータ、Beyond MVGはMainnetでのみ表示されます。"
+  ],
+  "Oppdatering feilet eller data er eldre enn 3,5 minutter.": [
+    "Oppdatering feilet eller data er eldre enn 3,5 minutter.",
+    "Error de actualización o datos de hace más de 3,5 minutos.",
+    "Update failed or data is over 3.5 minutes old.",
+    "更新に失敗したか、データが3分30秒以上前のものです。"
+  ],
+  "% fullført": [
+    "% fullført",
+    "% completado",
+    "% complete",
+    "% 完了"
+  ],
+  "slots igjen": [
+    "slots igjen",
+    "slots restantes",
+    "slots remaining",
+    "スロット（残り）"
+  ],
+  "Blokk": [
+    "Blokk",
+    "Bloque",
+    "Block",
+    "ブロック"
+  ],
+  "Synkronisering": [
+    "Synkronisering",
+    "Sincronización",
+    "Sync progress",
+    "同期率"
+  ],
+  "Registrerte DReps": [
+    "Registrerte DReps",
+    "DReps registrados",
+    "Registered DReps",
+    "登録済みDRep"
+  ],
+  "Protokollaktive": [
+    "Protokollaktive",
+    "DReps activos según el protocolo",
+    "Protocol-active DReps",
+    "プロトコル上有効なDRep"
+  ],
+  "Forslag i noden": [
+    "Forslag i noden",
+    "Propuestas en el nodo",
+    "Proposals on the node",
+    "ノード上の提案"
+  ],
+  "Utløper etter epoken": [
+    "Utløper etter epoken",
+    "Caducan al finalizar la época",
+    "Expire after this epoch",
+    "今エポック末で期限切れ"
+  ],
+  "Forslagstype": [
+    "Forslagstype",
+    "Tipo de propuesta",
+    "Proposal type",
+    "提案の種類"
+  ],
+  "Alle typer": [
+    "Alle typer",
+    "Todos los tipos",
+    "All types",
+    "すべての種類"
+  ],
+  "Hver kolonne viser ja / nei / avstår i nodens nåværende stemmekart. Tallene er uvektet. Utløp er siste epoke for forslaget.": [
+    "Hver kolonne viser ja / nei / avstår i nodens nåværende stemmekart. Tallene er uvektet. Utløp er siste epoke for forslaget.",
+    "Cada columna muestra sí / no / abstención según el nodo, sin ponderación. La caducidad indica la última época de la propuesta.",
+    "Each column shows yes / no / abstain from the node, without weighting. Expiry is the proposal’s final epoch.",
+    "各列はノードが記録した賛成・反対・棄権の件数です。重み付けはありません。期限は提案の最終エポックです。"
+  ],
+  "Type og transaksjon": [
+    "Type og transaksjon",
+    "Tipo y transacción",
+    "Type and transaction",
+    "種類とトランザクション"
+  ],
+  "Innlevert": [
+    "Innlevert",
+    "Presentación",
+    "Submitted",
+    "提出"
+  ],
+  "Utløp": [
+    "Utløp",
+    "Caducidad",
+    "Expiry",
+    "期限"
+  ],
+  "Venter på DB Sync. Prøver igjen automatisk.": [
+    "Venter på DB Sync. Prøver igjen automatisk.",
+    "Esperando a DB Sync. Se reintentará automáticamente.",
+    "Waiting for DB Sync. Retrying automatically.",
+    "DB Syncを待機中です。自動的に再試行します。"
+  ],
+  "Henter Mainnet …": [
+    "Henter Mainnet …",
+    "Cargando Mainnet…",
+    "Loading Mainnet…",
+    "Mainnetを読み込んでいます…"
+  ],
+  "KRYPTOLABS　/　CARDANO MAINNET　·　EPOKE": [
+    "KRYPTOLABS　/　CARDANO MAINNET　·　EPOKE",
+    "KRYPTOLABS / CARDANO MAINNET · ÉPOCA",
+    "KRYPTOLABS / CARDANO MAINNET · EPOCH",
+    "KRYPTOLABS / CARDANO MAINNET · エポック"
+  ],
+  "Governance": [
+    "Styring",
+    "Gobernanza",
+    "Governance",
+    "ガバナンス"
+  ],
+  "Se forslag og frister i noden →": [
+    "Se forslag og frister i noden →",
+    "Ver propuestas y plazos en el nodo →",
+    "View proposals and deadlines on the node →",
+    "ノードの提案と期限を見る →"
+  ],
+  "DB-blokk ved uttrekk ·": [
+    "DB-blokk ved uttrekk ·",
+    "Bloque de la BD al consultar ·",
+    "DB block at capture ·",
+    "取得時のDBブロック ·"
+  ],
+  "min siden ·": [
+    "min siden ·",
+    "min de antigüedad ·",
+    "min ago ·",
+    "分前 ·"
+  ],
+  "blokker bak noden ved måling": [
+    "blokker bak noden ved måling",
+    "bloques de retraso respecto al nodo",
+    "blocks behind the node at capture",
+    "ブロックの遅れ（取得時）"
+  ],
+  "⚠ Oppdatering feilet ·": [
+    "⚠ Oppdatering feilet ·",
+    "⚠ Error de actualización ·",
+    "⚠ Update failed ·",
+    "⚠ 更新失敗 ·"
+  ],
+  "Node": [
+    "Node",
+    "Nodo",
+    "Node",
+    "ノード"
+  ],
+  "·　 Hentet": [
+    "·　 Hentet",
+    "· Consulta",
+    "· Retrieved",
+    "· 取得日時"
+  ],
+  "Stemte siste 20 epoker": [
+    "Stemte siste 20 epoker",
+    "Votaron en las últimas 20 épocas",
+    "Voted in the last 20 epochs",
+    "直近20エポックで投票"
+  ],
+  "Aktive CC-medlemmer": [
+    "Aktive CC-medlemmer",
+    "Miembros activos del CC",
+    "Active CC members",
+    "有効なCCメンバー"
+  ],
+  "Forslag totalt": [
+    "Forslag totalt",
+    "Total de propuestas",
+    "Total proposals",
+    "提案総数"
+  ],
+  "Stemmer totalt": [
+    "Stemmer totalt",
+    "Total de votos",
+    "Total votes",
+    "投票総数"
+  ],
+  "Medlemsstatus målt": [
+    "Medlemsstatus målt",
+    "Estado de miembros registrado el",
+    "Membership measured",
+    "メンバー状況の測定日時"
+  ],
+  "· Perioden under gjelder grafen.": [
+    "· Perioden under gjelder grafen.",
+    "· El período se aplica al gráfico.",
+    "· The period below applies to the chart.",
+    "· 期間指定はグラフのみに適用されます。"
+  ],
+  "Topp 10 ·": [
+    "Topp 10 ·",
+    "Los 10 principales ·",
+    "Top 10 ·",
+    "上位10件 ·"
+  ],
+  "Andel av delegert ADA hos gyldige DReps ved epokestart. Faste valg er utelatt.": [
+    "Andel av delegert ADA hos gyldige DReps ved epokestart. Faste valg er utelatt.",
+    "Porcentaje de ADA delegada a DReps habilitados al inicio de la época. Se excluyen las opciones fijas.",
+    "Share of ADA delegated to eligible DReps at epoch start. Fixed options excluded.",
+    "エポック開始時に有効なDRepへの委任ADAに占める割合。固定の選択肢は除外しています。"
+  ],
+  "DRep-aktivitet": [
+    "DRep-aktivitet",
+    "Actividad de los DReps",
+    "DRep activity",
+    "DRepの活動"
+  ],
+  "6 epoker": [
+    "6 epoker",
+    "6 épocas",
+    "6 epochs",
+    "6エポック"
+  ],
+  "18 epoker": [
+    "18 epoker",
+    "18 épocas",
+    "18 epochs",
+    "18エポック"
+  ],
+  "Egendefinert": [
+    "Egendefinert",
+    "Personalizado",
+    "Custom",
+    "カスタム"
+  ],
+  "Fra epoke": [
+    "Fra epoke",
+    "Desde la época",
+    "From epoch",
+    "開始エポック"
+  ],
+  "Til epoke": [
+    "Til epoke",
+    "Hasta la época",
+    "To epoch",
+    "終了エポック"
+  ],
+  "● Oppfyller stemmekravet": [
+    "● Oppfyller stemmekravet",
+    "● Cumple el requisito de voto",
+    "● Meets voting requirement",
+    "● 投票条件を満たす"
+  ],
+  "● Stemte i epoken": [
+    "● Stemte i epoken",
+    "● Votó en la época",
+    "● Voted this epoch",
+    "● 当該エポックで投票"
+  ],
+  "● Aktiv ADA (%)": [
+    "● Aktiv ADA (%)",
+    "● ADA activa (%)",
+    "● Active ADA (%)",
+    "● アクティブADA（%）"
+  ],
+  "Stemmekrav": [
+    "Stemmekrav",
+    "Requisito de voto",
+    "Voting requirement",
+    "投票条件"
+  ],
+  "Stemte": [
+    "Stemte",
+    "Votaron",
+    "Voted",
+    "投票済み"
+  ],
+  "Aktiv ADA %": [
+    "Aktiv ADA %",
+    "ADA activa %",
+    "Active ADA %",
+    "アクティブADA %"
+  ],
+  "Ingen epoker i intervallet.": [
+    "Ingen epoker i intervallet.",
+    "No hay épocas en este intervalo.",
+    "No epochs in this range.",
+    "指定した範囲にエポックがありません。"
+  ],
+  "Aktiv ADA inkluderer alltid mistillit. Pågående epoke er foreløpig.": [
+    "Aktiv ADA inkluderer alltid mistillit. Pågående epoke er foreløpig.",
+    "La ADA activa incluye la opción de desconfianza permanente (Always No Confidence). Los datos de la época actual son provisionales.",
+    "Active ADA includes Always No Confidence. The current epoch is provisional.",
+    "アクティブADAには常に不信任（Always No Confidence）が含まれます。現在のエポックの値は暫定です。"
+  ],
+  "Kontroller mot Beyond MVG →": [
+    "Kontroller mot Beyond MVG →",
+    "Comparar con Beyond MVG →",
+    "Compare with Beyond MVG →",
+    "Beyond MVGと比較 →"
+  ],
+  "Nettverk": [
+    "Nettverk",
+    "Red",
+    "Network",
+    "ネットワーク"
+  ],
+  "TESTNET": [
+    "TESTNET",
+    "RED DE PRUEBAS",
+    "TESTNET",
+    "テストネット"
+  ],
+  "MAINNET · Kun lesing · Navn fra lokal DB Sync der de finnes. Stemmetall er uvektet. Eksterne metadata og signering er utilgjengelige.": [
+    "MAINNET · Kun lesing · Navn fra lokale metadata der de finnes. Stemmetall er uvektet. Signering er deaktivert.",
+    "MAINNET · Solo lectura · Nombres de metadatos locales cuando estén disponibles. Votos sin ponderar. Firma desactivada.",
+    "MAINNET · Read only · Names from local metadata when available. Votes are unweighted. Signing is disabled.",
+    "MAINNET · 閲覧専用 · ローカルのメタデータに名前がある場合は表示します。投票は重み付けなし。署名は無効です。"
+  ],
+  "Henter …": [
+    "Henter …",
+    "Cargando…",
+    "Loading…",
+    "読み込み中…"
+  ],
+  "Ikke tilgjengelig i lokal modus.": [
+    "Ikke tilgjengelig i lokal modus.",
+    "No disponible en modo local.",
+    "Unavailable in local mode.",
+    "ローカルモードでは利用できません。"
+  ],
+  "Aktiv ADA": [
+    "Aktiv ADA",
+    "ADA activa",
+    "Active ADA",
+    "アクティブADA"
+  ],
+  "Unike delegerte adresser": [
+    "Unike delegerte adresser",
+    "Direcciones delegantes únicas",
+    "Unique delegating addresses",
+    "委任元アドレス数"
+  ],
+  "Bytte av DRep": [
+    "Bytte av DRep",
+    "Cambios de DRep",
+    "DRep changes",
+    "DRepの変更"
+  ],
+  "DRep-begrunnelser": [
+    "DRep-begrunnelser",
+    "Justificaciones de DReps",
+    "DRep rationales",
+    "DRepの投票理由"
+  ],
+  "Netto DReps": [
+    "Netto DReps",
+    "Variación neta de DReps",
+    "Net DRep change",
+    "DRep純増減"
+  ],
+  "SPO-deltakelse": [
+    "SPO-deltakelse",
+    "Participación de SPO",
+    "SPO participation",
+    "SPOの参加"
+  ],
+  "SPO-lojalitet": [
+    "SPO-lojalitet",
+    "Retención de SPO",
+    "SPO retention",
+    "SPO委任継続率"
+  ],
+  "CC-responstid": [
+    "CC-responstid",
+    "Tiempo de respuesta del CC",
+    "CC response time",
+    "CCの応答時間"
+  ],
+  "CC-begrunnelser": [
+    "CC-begrunnelser",
+    "Justificaciones del CC",
+    "CC rationales",
+    "CCの投票理由"
+  ],
+  "CC-avhold": [
+    "CC-avhold",
+    "Abstenciones del CC",
+    "CC abstentions",
+    "CCの棄権"
+  ],
+  "Aktiv andel av ADA": [
+    "Aktiv andel av ADA",
+    "Porcentaje de ADA activa",
+    "Active share of ADA",
+    "アクティブADAの割合"
+  ],
+  "Unike stake-adresser": [
+    "Unike stake-adresser",
+    "Direcciones de staking únicas",
+    "Unique stake addresses",
+    "ステークアドレス数（重複なし）"
+  ],
+  "Andel som byttet DRep": [
+    "Andel som byttet DRep",
+    "Porcentaje que cambió de DRep",
+    "Share switching DReps",
+    "DRepを変更した割合"
+  ],
+  "Gini-koeffisient": [
+    "Gini-koeffisient",
+    "Coeficiente de Gini",
+    "Gini coefficient",
+    "ジニ係数"
+  ],
+  "Nakamoto-koeffisient": [
+    "Nakamoto-koeffisient",
+    "Coeficiente de Nakamoto",
+    "Nakamoto coefficient",
+    "ナカモト係数"
+  ],
+  "Stemmer med begrunnelse": [
+    "Stemmer med begrunnelse",
+    "Votos con justificación",
+    "Votes with rationale",
+    "理由付き投票"
+  ],
+  "Nettoendring per periode": [
+    "Nettoendring per periode",
+    "Variación neta por período",
+    "Net change per period",
+    "期間ごとの純増減"
+  ],
+  "Gjennomsnittlig deltakelse": [
+    "Gjennomsnittlig deltakelse",
+    "Participación media",
+    "Average participation",
+    "平均参加率"
+  ],
+  "ADA hos samme pool": [
+    "ADA hos samme pool",
+    "ADA que sigue en el mismo pool",
+    "ADA remaining with the same pool",
+    "同じプールへの委任を継続したADA"
+  ],
+  "Median til første svar": [
+    "Median til første svar",
+    "Mediana del tiempo de primera respuesta",
+    "Median time to first response",
+    "初回応答時間の中央値"
+  ],
+  "Andel som avstår": [
+    "Andel som avstår",
+    "Tasa de abstención",
+    "Abstention rate",
+    "棄権率"
+  ],
+  "ADA-eiere": [
+    "ADA-eiere",
+    "Titulares de ADA",
+    "ADA holders",
+    "ADA保有者"
+  ],
+  "Konstitusjonskomité": [
+    "Konstitusjonskomité",
+    "Comité Constitucional",
+    "Constitutional Committee",
+    "憲法委員会"
+  ],
+  "Kontrollfilen kunne ikke leses.": [
+    "Kontrollfilen kunne ikke leses.",
+    "No se pudo leer el archivo de validación.",
+    "Could not read the validation file.",
+    "検証ファイルを読み込めませんでした。"
+  ],
+  "Henter målingene …": [
+    "Henter målingene …",
+    "Cargando métricas…",
+    "Loading metrics…",
+    "指標を読み込んでいます…"
+  ],
+  "MAINNET　 /　 HISTORISK KONTROLL　 /　 EPOKE 537–609": [
+    "MAINNET　 /　 HISTORISK KONTROLL　 /　 EPOKE 537–609",
+    "MAINNET / REVISIÓN HISTÓRICA / ÉPOCAS 537–609",
+    "MAINNET / HISTORICAL REVIEW / EPOCHS 537–609",
+    "MAINNET / 過去データの検証 / エポック537–609"
+  ],
+  "Last ned alle verdier ↓": [
+    "Last ned alle verdier ↓",
+    "Descargar todos los valores ↓",
+    "Download all values ↓",
+    "全データをダウンロード ↓"
+  ],
+  "målinger med fullt samsvar": [
+    "målinger med fullt samsvar",
+    "métricas con coincidencia total",
+    "metrics fully matched",
+    "完全一致した指標"
+  ],
+  "like verdier": [
+    "like verdier",
+    "valores coincidentes",
+    "matching values",
+    "一致した値"
+  ],
+  "avvikende verdier": [
+    "avvikende verdier",
+    "valores distintos",
+    "different values",
+    "異なる値"
+  ],
+  "% samsvar": [
+    "% samsvar",
+    "% de coincidencia",
+    "% match",
+    "% 一致"
+  ],
+  "verdier · begge SPO-versjoner": [
+    "verdier · begge SPO-versjoner",
+    "valores · ambas versiones de SPO",
+    "values · both SPO versions",
+    "件 · SPOの両バージョンを含む"
+  ],
+  "Alle målinger": [
+    "Alle målinger",
+    "Todas las métricas",
+    "All metrics",
+    "すべての指標"
+  ],
+  "avvik": [
+    "avvik",
+    "diferencias",
+    "differences",
+    "件の差異"
+  ],
+  "Fullt samsvar": [
+    "Fullt samsvar",
+    "Coincidencia total",
+    "Full match",
+    "完全一致"
+  ],
+  "✓ Fullt samsvar": [
+    "✓ Fullt samsvar",
+    "✓ Coincidencia total",
+    "✓ Full match",
+    "✓ 完全一致"
+  ],
+  "Tall = avvik": [
+    "Tall = avvik",
+    "Número = diferencias",
+    "Number = differences",
+    "数字は差異の件数"
+  ],
+  "3 epoker": [
+    "3 epoker",
+    "3 épocas",
+    "3 epochs",
+    "3エポック"
+  ],
+  "12 epoker": [
+    "12 epoker",
+    "12 épocas",
+    "12 epochs",
+    "12エポック"
+  ],
+  "Medlem": [
+    "Medlem",
+    "Miembro",
+    "Member",
+    "メンバー"
+  ],
+  "Samlet og valg": [
+    "Samlet og valg",
+    "Total y opciones",
+    "Total and choices",
+    "合計と選択肢"
+  ],
+  "Samlet": [
+    "Samlet",
+    "Total",
+    "Total",
+    "合計"
+  ],
+  "dager": [
+    "dager",
+    "días",
+    "days",
+    "日"
+  ],
+  "pp": [
+    "pp",
+    "pp",
+    "pp",
+    "ポイント"
+  ],
+  "Rapport": [
+    "Rapport",
+    "Informe",
+    "Report",
+    "レポート"
+  ],
+  "Differanse": [
+    "Differanse",
+    "Diferencia",
+    "Difference",
+    "差"
+  ],
+  "Versjon": [
+    "Versjon",
+    "Versión",
+    "Version",
+    "バージョン"
+  ],
+  "Utvalg": [
+    "Utvalg",
+    "Selección",
+    "Selection",
+    "対象"
+  ],
+  "Målefelt": [
+    "Målefelt",
+    "Indicador",
+    "Measure",
+    "測定項目"
+  ],
+  "┄ Rapport": [
+    "┄ Rapport",
+    "┄ Informe",
+    "┄ Report",
+    "┄ レポート"
+  ],
+  "av": [
+    "av",
+    "de",
+    "of",
+    "/"
+  ],
+  "like": [
+    "like",
+    "coinciden",
+    "match",
+    "件一致"
+  ],
+  "X-aksen viser rapporterte epoker eller intervaller.": [
+    "X-aksen viser rapporterte epoker eller intervaller.",
+    "El eje X muestra épocas o intervalos del informe.",
+    "The x-axis shows reported epochs or intervals.",
+    "横軸は報告されたエポックまたは期間です。"
+  ],
+  "Sammenligning per kategori.": [
+    "Sammenligning per kategori.",
+    "Comparación por categoría.",
+    "Comparison by category.",
+    "カテゴリー別の比較です。"
+  ],
+  "Verdier i ADA.": [
+    "Verdier i ADA.",
+    "Valores en ADA.",
+    "Values in ADA.",
+    "単位はADAです。"
+  ],
+  "Når tallene er like, overlapper kurvene i tidsserien.": [
+    "Når tallene er like, overlapper kurvene i tidsserien.",
+    "Las líneas se superponen cuando coinciden los valores.",
+    "Lines overlap where the values match.",
+    "値が一致すると線が重なります。"
+  ],
+  "Største avvik ·": [
+    "Største avvik ·",
+    "Mayor diferencia ·",
+    "Largest difference ·",
+    "最大の差 ·"
+  ],
+  "DB Sync minus rapporten": [
+    "DB Sync minus rapporten",
+    "DB Sync menos el informe",
+    "DB Sync minus report",
+    "DB Sync − レポート"
+  ],
+  "· prosentpoeng (pp)": [
+    "· prosentpoeng (pp)",
+    "· puntos porcentuales (pp)",
+    "· percentage points (pp)",
+    "· パーセントポイント"
+  ],
+  "✓ Alle verdiene i dette utvalget samsvarer med rapportens presisjon.": [
+    "✓ Alle verdiene i dette utvalget samsvarer med rapportens presisjon.",
+    "✓ Todos los valores coinciden con la precisión del informe.",
+    "✓ All selected values match at the report’s precision.",
+    "✓ 選択したすべての値がレポートの表示精度で一致しています。"
+  ],
+  "Datagrunnlag ·": [
+    "Datagrunnlag ·",
+    "Datos de origen ·",
+    "Source data ·",
+    "元データ ·"
+  ],
+  "Kun avvik": [
+    "Kun avvik",
+    "Solo diferencias",
+    "Differences only",
+    "差異のみ"
+  ],
+  "Epoke / gruppe": [
+    "Epoke / gruppe",
+    "Época / grupo",
+    "Epoch / group",
+    "エポック / グループ"
+  ],
+  "InfoAction": [
+    "Informasjon",
+    "Información",
+    "Information",
+    "情報"
+  ],
+  "TreasuryWithdrawals": [
+    "Uttak fra statskassen",
+    "Retiros de la tesorería",
+    "Treasury withdrawals",
+    "トレジャリーからの引き出し"
+  ],
+  "ParameterChange": [
+    "Parameterendring",
+    "Cambio de parámetros",
+    "Parameter change",
+    "パラメータ変更"
+  ],
+  "UpdateCommittee": [
+    "Endring av CC",
+    "Actualización del CC",
+    "Committee update",
+    "委員会の更新"
+  ],
+  "NewConstitution": [
+    "Ny grunnlov",
+    "Nueva constitución",
+    "New constitution",
+    "新憲法"
+  ],
+  "NoConfidence": [
+    "Mistillit",
+    "Moción de censura",
+    "No confidence",
+    "不信任"
+  ],
+  "HardForkInitiation": [
+    "Igangsetting av hardfork",
+    "Inicio de hard fork",
+    "Hard fork initiation",
+    "ハードフォークの開始"
+  ],
+  "circulating_ada": [
+    "ADA i omløp",
+    "ADA en circulación",
+    "Circulating ADA",
+    "流通ADA"
+  ],
+  "abstain_ada": [
+    "Avhold (ADA)",
+    "Abstención (ADA)",
+    "Abstain (ADA)",
+    "棄権（ADA）"
+  ],
+  "no_confidence_ada": [
+    "Mistillit (ADA)",
+    "Moción de censura (ADA)",
+    "No confidence (ADA)",
+    "不信任（ADA）"
+  ],
+  "active_drep_ada": [
+    "Aktive DReps (ADA)",
+    "DReps activos (ADA)",
+    "Active DReps (ADA)",
+    "有効なDRep（ADA）"
+  ],
+  "inactive_drep_ada": [
+    "Inaktive DReps (ADA)",
+    "DReps inactivos (ADA)",
+    "Inactive DReps (ADA)",
+    "無効なDRep（ADA）"
+  ],
+  "not_delegated_ada": [
+    "Ikke delegert (ADA)",
+    "ADA sin delegar",
+    "Undelegated ADA",
+    "未委任ADA"
+  ],
+  "total_delegated_at_e0": [
+    "Delegert ved start",
+    "Delegación inicial",
+    "Delegated at start",
+    "開始時の委任数"
+  ],
+  "still_delegated": [
+    "Fortsatt delegert",
+    "Siguen delegando",
+    "Still delegated",
+    "委任継続"
+  ],
+  "changed_drep": [
+    "Byttet DRep",
+    "Cambio de DRep",
+    "Switched DRep",
+    "DRep変更数"
+  ],
+  "left_delegation": [
+    "Avsluttet delegering",
+    "Dejaron de delegar",
+    "Stopped delegating",
+    "委任終了"
+  ],
+  "churn_pct_among_active": [
+    "Bytteandel blant aktive",
+    "Cambios entre direcciones activas",
+    "Churn among active addresses",
+    "有効アドレスの変更率"
+  ],
+  "active_voting_options_count": [
+    "Antall stemmealternativer",
+    "Opciones de voto",
+    "Voting options",
+    "投票選択肢数"
+  ],
+  "total_stake_ada": [
+    "Total stake (ADA)",
+    "Stake total (ADA)",
+    "Total stake (ADA)",
+    "総ステーク（ADA）"
+  ],
+  "total_dreps": [
+    "Antall DReps",
+    "Total de DReps",
+    "Total DReps",
+    "DRep総数"
+  ],
+  "total_active_stake_ada": [
+    "Aktiv stake (ADA)",
+    "Stake activo (ADA)",
+    "Active stake (ADA)",
+    "有効ステーク（ADA）"
+  ],
+  "threshold_stake_ada": [
+    "Terskel (ADA)",
+    "Umbral (ADA)",
+    "Threshold (ADA)",
+    "しきい値（ADA）"
+  ],
+  "cumulative_stake_at_nakamoto_ada": [
+    "Samlet ADA ved terskelen",
+    "ADA acumulada en el umbral",
+    "Cumulative ADA at threshold",
+    "しきい値到達時の累積ADA"
+  ],
+  "cumulative_pct_at_nakamoto": [
+    "Samlet andel ved terskelen",
+    "Porcentaje acumulado en el umbral",
+    "Cumulative share at threshold",
+    "しきい値到達時の累積比率"
+  ],
+  "total_drep_votes": [
+    "DRep-stemmer",
+    "Votos de DReps",
+    "DRep votes",
+    "DRep投票数"
+  ],
+  "votes_with_rationale": [
+    "Antall med begrunnelse",
+    "Votos con justificación",
+    "Votes with rationale",
+    "理由付き投票数"
+  ],
+  "votes_without_rationale": [
+    "Antall uten begrunnelse",
+    "Votos sin justificación",
+    "Votes without rationale",
+    "理由なし投票数"
+  ],
+  "new_registrations_r": [
+    "Nyregistreringer",
+    "Nuevos registros",
+    "New registrations",
+    "新規登録"
+  ],
+  "retirements_d": [
+    "Avregistreringer",
+    "Bajas",
+    "Retirements",
+    "登録解除"
+  ],
+  "inactive_i": [
+    "Ble inaktive",
+    "Pasaron a inactivos",
+    "Became inactive",
+    "無効化"
+  ],
+  "net_change_rate_per_epoch": [
+    "Nettoendring per epoke",
+    "Variación neta por época",
+    "Net change per epoch",
+    "エポックごとの純増減"
+  ],
+  "total_pool_stake_ada": [
+    "Pool-stake (ADA)",
+    "Stake de pools (ADA)",
+    "Pool stake (ADA)",
+    "プールのステーク（ADA）"
+  ],
+  "total_active_pools": [
+    "Aktive pooler",
+    "Pools activos",
+    "Active pools",
+    "稼働プール"
+  ],
+  "active_spo_ada_excluding_no_confidence": [
+    "Aktiv SPO-stake uten mistillit",
+    "Stake activo de SPO sin moción de censura",
+    "Active SPO stake excluding no confidence",
+    "不信任を除く有効なSPOステーク"
+  ],
+  "not_staked_ada": [
+    "ADA uten staking",
+    "ADA sin staking",
+    "Unstaked ADA",
+    "未ステーキングADA"
+  ],
+  "pct_staked": [
+    "Andel i staking",
+    "Porcentaje en staking",
+    "Staked share",
+    "ステーキング率"
+  ],
+  "pct_abstain": [
+    "Andel avhold",
+    "Porcentaje de abstención",
+    "Abstain share",
+    "棄権率"
+  ],
+  "pct_no_confidence": [
+    "Andel mistillit",
+    "Porcentaje de censura",
+    "No confidence share",
+    "不信任の割合"
+  ],
+  "total_actions": [
+    "Antall forslag",
+    "Propuestas",
+    "Proposals",
+    "提案数"
+  ],
+  "mandatory_actions_count": [
+    "Obligatoriske forslag",
+    "Acciones obligatorias",
+    "Mandatory actions",
+    "投票必須の提案数"
+  ],
+  "min_overall_engagement_pct": [
+    "Laveste deltakelse",
+    "Participación mínima",
+    "Minimum participation",
+    "最低参加率"
+  ],
+  "max_overall_engagement_pct": [
+    "Høyeste deltakelse",
+    "Participación máxima",
+    "Maximum participation",
+    "最高参加率"
+  ],
+  "avg_mandatory_engagement_pct": [
+    "Snitt for obligatoriske forslag",
+    "Participación obligatoria media",
+    "Mandatory participation, mean",
+    "必須提案の平均参加率"
+  ],
+  "min_mandatory_engagement_pct": [
+    "Laveste obligatoriske deltakelse",
+    "Participación obligatoria mínima",
+    "Mandatory participation, minimum",
+    "必須提案の最低参加率"
+  ],
+  "max_mandatory_engagement_pct": [
+    "Høyeste obligatoriske deltakelse",
+    "Participación obligatoria máxima",
+    "Mandatory participation, maximum",
+    "必須提案の最高参加率"
+  ],
+  "total_raw_spo_power_ada": [
+    "Brutto stemmevekt for SPO",
+    "Poder de voto bruto de SPO",
+    "Gross SPO voting power",
+    "SPO総投票力"
+  ],
+  "total_abstain_stake_ada": [
+    "Stake som avstår",
+    "Stake en abstención",
+    "Abstaining stake",
+    "棄権ステーク"
+  ],
+  "total_effective_spo_power_ada": [
+    "Effektiv SPO-stemmevekt",
+    "Poder de voto efectivo de SPO",
+    "Effective SPO voting power",
+    "SPO実効投票力"
+  ],
+  "total_delegators_at_e0": [
+    "Delegatorer ved start",
+    "Delegadores iniciales",
+    "Initial delegators",
+    "開始時の委任者数"
+  ],
+  "total_stake_at_e0_ada": [
+    "Startbeløp (ADA)",
+    "Stake inicial (ADA)",
+    "Initial stake (ADA)",
+    "初期ステーク（ADA）"
+  ],
+  "sticky_delegators": [
+    "Delegatorer i samme pool",
+    "Delegadores retenidos",
+    "Retained delegators",
+    "継続した委任者数"
+  ],
+  "sticky_stake_ada": [
+    "Beholdt stake (ADA)",
+    "Stake retenido (ADA)",
+    "Retained stake (ADA)",
+    "継続ステーク（ADA）"
+  ],
+  "moved_delegators": [
+    "Delegatorer som flyttet",
+    "Delegadores que cambiaron",
+    "Delegators who moved",
+    "移動した委任者数"
+  ],
+  "moved_stake_ada": [
+    "Flyttet stake (ADA)",
+    "Stake trasladado (ADA)",
+    "Moved stake (ADA)",
+    "移動ステーク（ADA）"
+  ],
+  "moved_stake_pct": [
+    "Andel flyttet",
+    "Porcentaje trasladado",
+    "Share moved",
+    "移動率"
+  ],
+  "action_count": [
+    "Antall forslag",
+    "Número de propuestas",
+    "Proposal count",
+    "提案数"
+  ],
+  "total_votes_cast": [
+    "Avgitte stemmer",
+    "Votos emitidos",
+    "Votes cast",
+    "投票数"
+  ],
+  "avg_cc_votes_per_action": [
+    "CC-stemmer per forslag",
+    "Votos del CC por propuesta",
+    "CC votes per proposal",
+    "提案ごとのCC投票数"
+  ],
+  "avg_cc_participation_pct": [
+    "Gjennomsnittlig CC-deltakelse",
+    "Participación media del CC",
+    "Average CC participation",
+    "CC平均参加率"
+  ],
+  "median_last_response_days": [
+    "Median til siste svar",
+    "Mediana hasta la última respuesta",
+    "Median time to last response",
+    "最終応答時間の中央値"
+  ],
+  "total_votes": [
+    "Antall stemmer",
+    "Total de votos",
+    "Total votes",
+    "投票総数"
+  ],
+  "yes_count": [
+    "Ja-stemmer",
+    "Votos a favor",
+    "Yes votes",
+    "賛成票"
+  ],
+  "no_count": [
+    "Nei-stemmer",
+    "Votos en contra",
+    "No votes",
+    "反対票"
+  ],
+  "abstain_count": [
+    "Avholdende stemmer",
+    "Abstenciones",
+    "Abstentions",
+    "棄権票"
+  ],
+  "Begrunnelse": [
+    "Begrunnelse",
+    "Justificación",
+    "Rationale",
+    "投票理由"
+  ]
+}
