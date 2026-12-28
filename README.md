@@ -1,4 +1,8 @@
-> KryptoLabs local branch: see [local deployment](local/README.md). The following describes the upstream version.
+> **KryptoLabs** &middot; [Server architecture](docs/architecture.md) &middot; [Local deployment](local/README.md)
+
+[![Civitas server architecture](docs/civitas-stack.svg)](docs/architecture.md)
+
+> The following describes the upstream version.
 
 # Civitas
 
