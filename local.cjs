@@ -38,9 +38,11 @@ async function ledger(network){
  const preview=network==='preview'
  const cli=preview?process.env.HOME+'/preview/node/bin/cardano-cli':'/usr/local/bin/cardano-cli'
  const args=preview?['--testnet-magic','2','--socket-path',process.env.HOME+'/preview/node.socket']:['--mainnet','--socket-path',process.env.CARDANO_NODE_SOCKET_PATH||process.env.HOME+'/cardano-source/socket/node.socket']
- async function query(...cmd){return JSON.parse((await exec(cli,['latest','query',...cmd,...args],{timeout:20000,maxBuffer:48*1024*1024})).stdout)}
+ let era='latest'
+ async function query(...cmd){return JSON.parse((await exec(cli,[era,'query',...cmd,...args],{timeout:20000,maxBuffer:48*1024*1024})).stdout)}
  try{
  const node=await query('tip')
+ if(node.era==='Dijkstra')era='dijkstra'
  const g=await query('gov-state'),reps=await query('drep-state','--all-dreps')
  const after=await query('tip')
  if(node.epoch!==after.epoch)throw Error('Epoch transition')
