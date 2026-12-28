@@ -134,6 +134,10 @@ http.createServer((req,res)=>{
  if(req.headers['sec-fetch-site']==='cross-site'&&req.url.startsWith('/api/'))return send({},403)
  let url;try{url=new URL(req.url,'http://localhost')}catch{return send({},400)}
  const p=url.pathname,q=url.searchParams
+ if(p==='/map')return file('local/map/map.html','text/html; charset=utf-8')
+ if(p==='/map.js')return file('local/map/map.js','text/javascript; charset=utf-8')
+ if(p==='/map.jpg')return file('local/map/earth.jpg','image/jpeg')
+ if(p==='/api/peer-map')return file(path.join(process.env.HOME,'civitas-private','map-live.json'),'application/json')
  const network=q.get('network')??'mainnet'
  if(!['preview','mainnet'].includes(network)||q.getAll('network').length>1)return send({error:'Invalid network'},400)
  if(p==='/api/ledger')return send(live[network]||{network,error:true},live[network]?.node?200:503)

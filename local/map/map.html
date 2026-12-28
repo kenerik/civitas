@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="nb"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Civitas</title>
+<style>body{color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:#0b1521;color:#ecf4ff;font:15px system-ui}main{max-width:1900px;margin:auto;padding:14px}header,nav,footer{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}header{justify-content:space-between}h1{font-size:20px;margin:0}button,select{background:#152638;border:1px solid #37506a;color:inherit;font:inherit;cursor:pointer;padding:9px 12px;border-radius:8px;max-width:100%}button[aria-pressed=true]{border-color:#95d8ff;background:#234467}button:hover,select:hover{background:#29415b}small,footer{color:#abc0d5;font-size:13px}#scene{position:relative;overflow:hidden;border-radius:12px;background:#1f3a4b}canvas{display:block;width:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}#tip{position:absolute;background:#0b1521ed;padding:9px 13px;border-radius:7px;pointer-events:none;max-width:90%;white-space:pre-line;font-size:13px}#stats{padding:10px 14px;background:#152638;border-radius:8px;font-variant-numeric:tabular-nums}#list{columns:310px;column-gap:20px}article{break-inside:avoid;padding:8px 0;border-top:1px solid #263e52;line-height:1.55;overflow-wrap:anywhere;font-size:14px}article button{padding:3px 0;border:none;background:none;color:#90c9ff;text-align:left}h2{font-size:16px}footer{justify-content:space-between}select{min-width:120px}#city{max-width:min(100%,300px)}
+</style>
+<main><header><a href="/" style="color:inherit;text-decoration:none;letter-spacing:3px">← CIVITAS</a><h1 id="heading"></h1><small id="live" role="status">…</small></header>
+<nav id="nets"></nav>
+<nav><select aria-label="City" id="city"></select><button id="world">Hele verden</button><button id="eu">Europa</button><button id="minus" aria-label="Zoom ut">−</button><button id="plus" aria-label="Zoom inn">+</button><label><input id="labels" type="checkbox" checked> Bynavn</label></nav>
+<div id="scene"><canvas id="map" aria-label="Flatt verdenskart med forbindelser fra Karlsruhe"></canvas><div hidden id="tip"></div></div>
+<footer><div id="stats"></div><span id="credit"></span></footer>
+<section id="pools"><h2></h2><div id="list"></div></section>
+</main>
+<script src="/map.js"></script></html>

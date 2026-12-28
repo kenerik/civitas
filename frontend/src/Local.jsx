@@ -110,8 +110,8 @@ function Home(){
 export default function Local(){
  const preview=location.pathname==='/preview'
  const toggle=<div className="choices"><div className="switch" aria-label={tr("Nettverk")}><a aria-current={!preview?'page':undefined} href="/">Mainnet</a><a aria-current={preview?'page':undefined} href="/preview">Preview</a></div><Language/></div>
- if(preview)return <><nav className="kbar"><b>CIVITAS</b><strong>{tr("TESTNET")}</strong>{toggle}</nav><LangNote/><Ledger network="preview"/></>
- return <WalletContext.Provider value={{wallets:[],loggedIn:false}}><nav className="kbar"><b>CIVITAS</b>{Object.entries(links).map(([p,t])=><NavLink key={p} to={p}>{t}</NavLink>)}<a href="http://localhost:3000/d/mvg-mainnet-live/beyond-mvg-c2b7-mainnet">Grafana ↗</a>{toggle}</nav><LangNote/>
+ if(preview)return <><nav className="kbar"><b>CIVITAS</b><strong>{tr("TESTNET")}</strong><a href="/map">{{'nb-NO':'Nodekart','en-GB':'Node map','es-ES':'Mapa de nodos','ja-JP':'ノードマップ'}[locale]}</a>{toggle}</nav><LangNote/><Ledger network="preview"/></>
+ return <WalletContext.Provider value={{wallets:[],loggedIn:false}}><nav className="kbar"><b>CIVITAS</b>{Object.entries(links).map(([p,t])=><NavLink key={p} to={p}>{t}</NavLink>)}<a href="/map">{{'nb-NO':'Nodekart','en-GB':'Node map','es-ES':'Mapa de nodos','ja-JP':'ノードマップ'}[locale]}</a><a href="http://localhost:3000/d/mvg-mainnet-live/beyond-mvg-c2b7-mainnet">Grafana ↗</a>{toggle}</nav><LangNote/>
  <div className="klhint">{tr("MAINNET · Kun lesing · Navn fra lokal DB Sync der de finnes. Stemmetall er uvektet. Eksterne metadata og signering er utilgjengelige.")}</div>
  <Suspense fallback={<p>{tr("Henter …")}</p>}><Routes><Route path="/node" element={<Ledger network="mainnet"/>}/><Route path="/" element={<Home/>}/><Route path="/beyond" element={<Audit/>}/>{Object.keys(sections).map(k=><Route key={k} path={'/'+k+'/:id?'} element={<Current kind={k}/>}/>)}<Route path="*" element={<p>{tr("Ikke tilgjengelig i lokal modus.")}</p>}/></Routes></Suspense></WalletContext.Provider>
 }
